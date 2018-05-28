@@ -6,8 +6,8 @@ const moment = require('moment');
 
 const log = require('../logging');
 const AreaAzul = require('../areaazul');
-const AreaAzulMailer = require('areaazul-mailer');
-const AU = require('areaazul-utils');
+const AreaAzulMailer = require('@areaazul/mailer');
+const AU = require('@areaazul/utils');
 const Bookshelf = require('../database');
 
 const PessoaFisica = Bookshelf.model('PessoaFisica');
@@ -259,7 +259,7 @@ const Usuario = Bookshelf.Model.extend({
   ,
 
 
-  _listaVeiculos: (id, antesDe = moment().utc(), limite = 10, options) =>
+  _listaVeiculos: (id, antesDe = moment().utc(), limite = 10, options = null) =>
     Usuario
       .query(qb => {
         qb
@@ -275,7 +275,7 @@ const Usuario = Bookshelf.Model.extend({
       .fetchAll(options),
 
 
-  _extratoFinanceiro: (id, antesDe = moment().utc(), limite = 10, options) =>
+  _extratoFinanceiro: (id, antesDe = moment().utc(), limite = 10, options = null) =>
     Usuario
       .query(qb => {
         qb

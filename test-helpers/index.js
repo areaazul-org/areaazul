@@ -7,7 +7,7 @@ module.exports = function(AreaAzul) {
   const debug = require('debug')('areaazul-test-helper');
   const money = require('money-math');
 
-  const aazUtils = require('areaazul-utils');
+  const aazUtils = require('@areaazul/utils');
 
   const Bookshelf = AreaAzul._internals.Bookshelf;
   const Fiscalizacao = Bookshelf.model('Fiscalizacao');
@@ -277,7 +277,6 @@ module.exports = function(AreaAzul) {
       });
   };
 
-  exports.apagarAtivacaoId = _apagarAtivacaoId;
   function _apagarAtivacaoId(id, trx) {
     let ativacao;
     return new Ativacao({ id: id })
@@ -300,6 +299,7 @@ module.exports = function(AreaAzul) {
       .then(() => ativacao)
       .destroy({ transacting: trx, require: false });
   }
+  exports.apagarAtivacaoId = _apagarAtivacaoId;
 
   exports.apagarVeiculoPorPlaca = function(placa, trx) {
     placa = aazUtils.placaSemMascara(placa);

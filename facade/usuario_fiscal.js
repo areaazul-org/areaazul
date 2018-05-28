@@ -1,6 +1,6 @@
 const Bookshelf = require('../database');
 const log = require('../logging');
-const AreaazulUtils = require('areaazul-utils');
+const AreaazulUtils = require('@areaazul/utils');
 const UsuarioFiscal = Bookshelf.model('UsuarioFiscal');
 
 

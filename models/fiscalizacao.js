@@ -7,7 +7,7 @@ const Promise = require('bluebird');
 
 const AreaAzul = require('../areaazul');
 const log = require('../logging');
-const AreaazulUtils = require('areaazul-utils');
+const AreaazulUtils = require('@areaazul/utils');
 
 const Veiculo = Bookshelf.model('Veiculo');
 const UsuarioFiscal = Bookshelf.model('UsuarioFiscal');

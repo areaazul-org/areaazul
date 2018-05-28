@@ -1,7 +1,7 @@
 'use strict';
 
 const _ = require('lodash');
-const AU = require('areaazul-utils');
+const AU = require('@areaazul/utils');
 
 const AreaAzul = require('../areaazul');
 const Bookshelf = require('../database');

@@ -5,9 +5,9 @@ const _ = require('lodash');
 const AreaAzul = require('../areaazul');
 const Bookshelf = require('../database');
 
-const AreaAzulMailer = require('areaazul-mailer');
+const AreaAzulMailer = require('@areaazul/mailer');
 
-const util = require('areaazul-utils');
+const util = require('@areaazul/utils');
 
 const Token = Bookshelf.model('Token');
 

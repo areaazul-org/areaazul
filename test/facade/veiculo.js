@@ -9,7 +9,7 @@ const Bookshelf = AreaAzul._internals.Bookshelf;
 const Veiculo = AreaAzul.facade.Veiculo;
 
 const TestHelpers = require('../../test-helpers')(AreaAzul);
-const AreaAzulUtils = require('areaazul-utils');
+const AreaAzulUtils = require('@areaazul/utils');
 
 describe('facade Veiculo', function() {
   function apagarDadosDeTeste(placa, trx) {

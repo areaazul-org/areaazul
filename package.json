@@ -1,5 +1,5 @@
 {
-  "name": "areaazul",
+  "name": "@areaazul/api",
   "version": "2.4.2",
   "license": "UNLICENSED",
   "author": {
@@ -20,8 +20,8 @@
     "url": "git@bitbucket.org:solutions-inf-br/areaazul.git"
   },
   "dependencies": {
-    "areaazul-mailer": "^1.0.0",
-    "areaazul-utils": "^1.3.2",
+    "@areaazul/mailer": "^1.0.1",
+    "@areaazul/utils": "^1.3.4",
     "bcrypt-then": "^1.1.0",
     "bluebird": "^3.5.1",
     "body-parser": "^1.18.3",

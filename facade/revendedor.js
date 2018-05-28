@@ -1,7 +1,7 @@
 const log = require('../logging');
 const Bookshelf = require('../database');
 const Revendedor = Bookshelf.model('Revendedor');
-const AreaazulUtils = require('areaazul-utils');
+const AreaazulUtils = require('@areaazul/utils');
 
 module.exports.cadastrar = function(camposRevendedor) {
   log.info('revendedor::cadastrar()',

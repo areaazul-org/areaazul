@@ -11,7 +11,7 @@ const superagent = require('superagent');
 const AreaAzul = require('../areaazul');
 const Bookshelf = require('../database');
 const log = require('../logging');
-const AAU = require('areaazul-utils');
+const AAU = require('@areaazul/utils');
 const Usuario = Bookshelf.model('Usuario');
 const UsuarioHasVeiculo = Bookshelf.model('UsuarioHasVeiculo');
 const MovimentacaoConta = Bookshelf.model('MovimentacaoConta');
@@ -19,6 +19,28 @@ const Veiculo = Bookshelf.model('Veiculo');
 const Revendedor = Bookshelf.model('Revendedor');
 const UsuarioRevendedor = Bookshelf.model('UsuarioRevendedor');
 const Configuracao = Bookshelf.model('Configuracao');
+
+
+const AtivacaoUsuario = Bookshelf.Model.extend({
+  tableName: 'ativacao_usuario',
+  idAttribute: [ 'ativacao_id', 'usuario_id' ]
+});
+Bookshelf.model('AtivacaoUsuario', AtivacaoUsuario);
+
+
+const AtivacaoUsuarioRevendedor = Bookshelf.Model.extend({
+  tableName: 'ativacao_usuario_revendedor',
+  idAttribute: [ 'ativacao_id', 'usuario_revendedor_id' ]
+});
+Bookshelf.model('AtivacaoUsuarioRevendedor', AtivacaoUsuarioRevendedor);
+
+
+const AtivacaoUsuarioFiscal = Bookshelf.Model.extend({
+  tableName: 'ativacao_usuario_fiscal',
+  idAttribute: [ 'ativacao_id', 'usuario_fiscal_id' ]
+});
+Bookshelf.model('AtivacaoUsuarioFiscal', AtivacaoUsuarioFiscal);
+
 
 const Ativacao = Bookshelf.Model.extend({
   tableName: 'ativacao'
@@ -503,27 +525,6 @@ const Ativacao = Bookshelf.Model.extend({
 
 });
 Bookshelf.model('Ativacao', Ativacao);
-
-
-const AtivacaoUsuario = Bookshelf.Model.extend({
-  tableName: 'ativacao_usuario',
-  idAttribute: [ 'ativacao_id', 'usuario_id' ]
-});
-Bookshelf.model('AtivacaoUsuario', AtivacaoUsuario);
-
-
-const AtivacaoUsuarioRevendedor = Bookshelf.Model.extend({
-  tableName: 'ativacao_usuario_revendedor',
-  idAttribute: [ 'ativacao_id', 'usuario_revendedor_id' ]
-});
-Bookshelf.model('AtivacaoUsuarioRevendedor', AtivacaoUsuarioRevendedor);
-
-
-const AtivacaoUsuarioFiscal = Bookshelf.Model.extend({
-  tableName: 'ativacao_usuario_fiscal',
-  idAttribute: [ 'ativacao_id', 'usuario_fiscal_id' ]
-});
-Bookshelf.model('AtivacaoUsuarioFiscal', AtivacaoUsuarioFiscal);
 
 
 const Ativacoes = Bookshelf.Collection.extend({

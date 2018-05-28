@@ -5,7 +5,7 @@ const validation = require('./validation');
 
 const AreaAzul = require('../areaazul');
 const Bookshelf = require('../database');
-const AreaAzulUtils = require('areaazul-utils');
+const AreaAzulUtils = require('@areaazul/utils');
 const Pessoa = Bookshelf.model('Pessoa');
 
 const PessoaFisica = Bookshelf.Model.extend({

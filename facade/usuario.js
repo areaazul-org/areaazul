@@ -5,7 +5,7 @@ const log = require('../logging');
 const Bookshelf = require('../database');
 const Usuario = Bookshelf.model('Usuario');
 const AreaAzul = require('../areaazul');
-const AreaazulUtils = require('areaazul-utils');
+const AreaazulUtils = require('@areaazul/utils');
 
 module.exports.buscarPorId = function(id) {
   return Usuario

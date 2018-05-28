@@ -5,7 +5,7 @@
 
 'use strict';
 
-const AU = require('areaazul-utils');
+const AU = require('@areaazul/utils');
 
 const Bookshelf = require('../database');
 
